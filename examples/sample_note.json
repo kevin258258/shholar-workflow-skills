@@ -1,0 +1,45 @@
+{
+  "title_zh": "面向 Agent 工作流的结构化测试",
+  "original_title": "Structured Testing for Agentic Workflows",
+  "authors": [
+    "Alice Example",
+    "Bob Example"
+  ],
+  "year": 2024,
+  "source": "arXiv",
+  "arxiv_id": "2404.01234",
+  "zotero_key": "ABCD1234",
+  "zotero_url": "zotero://select/library/items/ABCD1234",
+  "arxiv_url": "https://arxiv.org/abs/2404.01234",
+  "tags": [
+    "paper",
+    "agents"
+  ],
+  "status": "reading",
+  "one_sentence_takeaway": "结构化测试可以让工作流自动化更稳定。",
+  "chinese_abstract": "本文研究如何提升工作流自动化的可靠性。",
+  "research_question": "如何在 agent 工作流中稳定验证行为？",
+  "core_method": "使用固定的失败-通过-渲染流水线。",
+  "key_results": "实验显示结构化测试降低了回归概率。",
+  "limitations": "目前样本覆盖面有限。",
+  "terminology_mapping": [
+    {
+      "term": "workflow",
+      "translation": "工作流"
+    },
+    {
+      "term": "regression",
+      "translation": "回归"
+    }
+  ],
+  "relevance": "可直接用于文献工作流技能开发。",
+  "follow_up_questions": [
+    "是否适用于大规模批处理？",
+    "如何和 Zotero 插件联动？"
+  ],
+  "my_focus": "关注模板稳定性和双语输出。",
+  "connected_topics": [
+    "Agent Systems",
+    "Research Automation"
+  ]
+}

@@ -39,13 +39,19 @@ python scripts/arxiv_query.py 'cat:cs.LG AND all:agent' --max-results 5
 Render a Zotero note from a structured JSON file:
 
 ```bash
-python scripts/render_zotero_note.py path/to/note.json
+python scripts/render_zotero_note.py examples/sample_note.json
 ```
 
 Render an Obsidian note from a structured JSON file:
 
 ```bash
-python scripts/render_obsidian_note.py path/to/note.json
+python scripts/render_obsidian_note.py examples/sample_note.json
+```
+
+Use the bundled sample input:
+
+```bash
+cat examples/sample_note.json
 ```
 
 ## Intended Workflow
@@ -71,3 +77,10 @@ This repository is intentionally small in v1. The core loop is:
 - human-gated selection
 - structured Chinese reading notes
 - durable Obsidian rendering
+
+## Development Notes
+
+- Helper-script tests live under `tests/`.
+- Skill definitions live under `skills/`.
+- The repository currently uses only the Python standard library for runtime scripts.
+- If you want to run external skill validators that depend on `PyYAML`, install that separately in your environment.

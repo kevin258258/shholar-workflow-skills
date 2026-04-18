@@ -39,13 +39,19 @@ python scripts/arxiv_query.py 'cat:cs.LG AND all:agent' --max-results 5
 把结构化 JSON 渲染成 Zotero 笔记：
 
 ```bash
-python scripts/render_zotero_note.py path/to/note.json
+python scripts/render_zotero_note.py examples/sample_note.json
 ```
 
 把结构化 JSON 渲染成 Obsidian 笔记：
 
 ```bash
-python scripts/render_obsidian_note.py path/to/note.json
+python scripts/render_obsidian_note.py examples/sample_note.json
+```
+
+查看仓库自带的样例输入：
+
+```bash
+cat examples/sample_note.json
 ```
 
 ## 目标工作流
@@ -71,3 +77,10 @@ python scripts/render_obsidian_note.py path/to/note.json
 - 人工确认的论文选择
 - 结构化中文精读笔记
 - 稳定的 Obsidian 渲染
+
+## 开发说明
+
+- 辅助脚本测试位于 `tests/`。
+- skill 定义位于 `skills/`。
+- 当前运行脚本只依赖 Python 标准库。
+- 如果你要运行依赖 `PyYAML` 的外部 skill 校验器，需要在本地环境单独安装该依赖。
