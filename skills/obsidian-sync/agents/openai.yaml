@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Sync"
+  short_description: "Render reviewed paper notes for Obsidian."
+  default_prompt: "Use $obsidian-sync to render a reviewed paper note into an Obsidian Markdown file."

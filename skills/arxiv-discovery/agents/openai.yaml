@@ -1,0 +1,4 @@
+interface:
+  display_name: "arXiv Discovery"
+  short_description: "Build a human-reviewed arXiv candidate queue."
+  default_prompt: "Use $arxiv-discovery to turn topic queries into a reviewed list of arXiv paper candidates."
